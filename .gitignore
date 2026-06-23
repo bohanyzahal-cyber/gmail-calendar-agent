@@ -1,0 +1,27 @@
+# ===== SECRETS — NEVER commit these (assignment requirement) =====
+credentials.json
+client_secret*.json
+token.json
+*.token
+.env
+.env.*
+!.env.example
+
+# ===== local test state =====
+.seeded_ids.json
+
+# ===== Python / uv =====
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

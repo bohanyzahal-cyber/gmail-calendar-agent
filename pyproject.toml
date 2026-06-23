@@ -1,0 +1,25 @@
+[project]
+name = "gmail-calendar-agent"
+version = "0.2.0"
+description = "AI agent that reads Gmail meeting requests and creates Google Calendar events (BIU L08 bonus)."
+requires-python = ">=3.10"
+dependencies = [
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.2",
+    "google-auth-httplib2>=0.2",
+    "matplotlib>=3.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

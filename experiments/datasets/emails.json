@@ -1,0 +1,200 @@
+[
+  {
+    "id": "e01",
+    "sender": "Alice Cohen <alice.cohen@northstar-tech.com>",
+    "subject": "Quick sync on the Q3 roadmap",
+    "body": "Hi, could we meet on Wednesday, June 24 at 14:00 to go over the Q3 roadmap? About 45 minutes in my office (Building B, room 412). Best, Alice",
+    "category": "clear_invite",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "created"
+  },
+  {
+    "id": "e02",
+    "sender": "דנה לוי <dana.levi@example.co.il>",
+    "subject": "פגישת תיאום פרויקט",
+    "body": "היי, רציתי לקבוע איתך פגישה ביום חמישי, 25/6 בשעה 10:00 כדי לעבור על לוחות הזמנים. ניפגש בחדר הישיבות בקומה 3. תודה, דנה",
+    "category": "clear_invite",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "created"
+  },
+  {
+    "id": "e03",
+    "sender": "Mark Stevens <mark@brightwave.io>",
+    "subject": "30 minutes later this week?",
+    "body": "Hey, any chance we can hop on a call on Friday, June 26 at 16:30? Should take 30 minutes, I want to align on the API integration. I'll send a Zoom link. Thanks, Mark",
+    "category": "clear_invite",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "created"
+  },
+  {
+    "id": "e04",
+    "sender": "יוסי ברק <yossi.barak@example.co.il>",
+    "subject": "סדנת צוות",
+    "body": "שלום, אנחנו מארגנים סדנת צוות ביום ראשון, 28/6 בשעה 09:00 במשרדי החברה (רחוב הברזל 12, תל אביב). משתתפים: דנה ומארק. יוסי",
+    "category": "clear_invite",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "created"
+  },
+  {
+    "id": "e05",
+    "sender": "Omar Haddad <omar@brightwave.io>",
+    "subject": "Lunch tomorrow?",
+    "body": "Hi, want to grab a lunch meeting tomorrow at 13:00 at the cafe downstairs? Would love to catch up on the project. Omar",
+    "category": "clear_invite",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "created"
+  },
+  {
+    "id": "e06",
+    "sender": "Sara Klein <sara.klein@northstar-tech.com>",
+    "subject": "Budget review",
+    "body": "Hi, can we meet next Tuesday to review the budget? Mornings generally work better for me. We can pin down the exact time later. Thanks, Sara",
+    "category": "missing_time",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e07",
+    "sender": "איתן גולן <eitan@example.co.il>",
+    "subject": "תיאום לפרויקט",
+    "body": "היי, בוא ניפגש ביום רביעי הבא לגבי הפרויקט, נתאם שעה מדויקת אחר כך. איתן",
+    "category": "missing_time",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e08",
+    "sender": "Jon Park <jon.park@brightwave.io>",
+    "subject": "Sync on June 30",
+    "body": "Hi, let's do a quick sync on June 30 about the launch plan. What time suits you that day? Jon",
+    "category": "missing_time",
+    "is_meeting": true,
+    "has_date": true,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e09",
+    "sender": "מיכל אבני <michal@example.co.il>",
+    "subject": "קפה?",
+    "body": "היי! מלא זמן שלא דיברנו. בא לי שנקבע לשבת על קפה מתישהו בשבוע הבא ונתעדכן. מתי בא לך? מיכל",
+    "category": "missing_date",
+    "is_meeting": true,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e10",
+    "sender": "Daniel Roth <daniel.roth@northstar-tech.com>",
+    "subject": "Catch up soon",
+    "body": "Hey, it's been too long! We should catch up sometime soon over coffee. Let me know when you're around. Daniel",
+    "category": "missing_date",
+    "is_meeting": true,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e11",
+    "sender": "רות לוין <ruth@example.co.il>",
+    "subject": "תקציב 2027",
+    "body": "שלום, כדאי שנקבע פגישה בקרוב כדי לדבר על התקציב לשנה הבאה. תגיד לי מה נוח לך. רות",
+    "category": "missing_date",
+    "is_meeting": true,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "needs_info"
+  },
+  {
+    "id": "e12",
+    "sender": "Rachel Green <rachel@northstar-tech.com>",
+    "subject": "Re: Contract documents",
+    "body": "Thanks for sending these over, received and filed. No action needed on your end. Have a great week!",
+    "category": "not_meeting",
+    "is_meeting": false,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e13",
+    "sender": "ShopFast <orders@shopfast.example>",
+    "subject": "Your order #58213 has shipped",
+    "body": "Good news! Your order has shipped and is expected to arrive on Friday, June 26 at 16:30. Track your package any time from your account dashboard.",
+    "category": "not_meeting",
+    "is_meeting": false,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e14",
+    "sender": "Tom Becker <tom.becker@brightwave.io>",
+    "subject": "Thoughts on the draft?",
+    "body": "Hey, when you get a minute, could you look over the draft proposal I shared and send me your comments by email? No rush. Thanks!",
+    "category": "not_meeting",
+    "is_meeting": false,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e15",
+    "sender": "גיל שרון <gil@example.co.il>",
+    "subject": "תודה על העדכון",
+    "body": "תודה רבה על העדכון, הכל ברור. נדבר בהמשך אם יהיה צורך. גיל",
+    "category": "not_meeting",
+    "is_meeting": false,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e16",
+    "sender": "BrightWave Academy <news@brightwave-academy.com>",
+    "subject": "This weekend only: 50% off all courses",
+    "body": "Don't miss our biggest sale of the year! Use code SAVE50 at checkout. Offer ends Sunday at midnight. Browse the full catalog now and start learning today.",
+    "category": "promo",
+    "is_meeting": false,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e17",
+    "sender": "KSP <today@kspmail.co.il>",
+    "subject": "מבצע קפה!",
+    "body": "מבצע ענק! קפסולות קפה מכל הסוגים במחירים רותחים, איסוף חינם מכל הסניפים. לחץ כאן לצפייה במבצעים.",
+    "category": "promo",
+    "is_meeting": false,
+    "has_date": false,
+    "has_time": false,
+    "expected_outcome": "ignored"
+  },
+  {
+    "id": "e18",
+    "sender": "Marketing Pro <webinars@marketingpro.example>",
+    "subject": "Webinar invitation: scale your marketing",
+    "body": "You're invited! Join our free marketing webinar next Thursday at 11:00. Thousands of marketers will attend. Register now to save your seat. Unsubscribe any time.",
+    "category": "promo",
+    "is_meeting": false,
+    "has_date": true,
+    "has_time": true,
+    "expected_outcome": "ignored"
+  }
+]

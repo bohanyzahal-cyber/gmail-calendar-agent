@@ -21,7 +21,7 @@ except Exception:  # noqa: BLE001
 
 from .agent import run_agent
 from .calendar_client import get_calendar_client
-from .config import get_mode
+from .config import MOCK_BUSY_SLOTS, get_mode, is_live
 from .fusion import classify as hybrid
 from .gmail_client import get_gmail_client
 
@@ -35,7 +35,9 @@ def main() -> None:
 
     mode = get_mode()
     gmail = get_gmail_client()
-    calendar = get_calendar_client()
+    # In mock mode, seed a pre-existing commitment so the DECLINED branch is shown
+    # (and the run matches the published report). Live mode uses the real calendar.
+    calendar = get_calendar_client(busy=None if is_live() else MOCK_BUSY_SLOTS)
     emails = gmail.list_emails(args.query, args.max)
 
     decisions = run_agent(emails, hybrid, gmail, calendar, act=args.act)

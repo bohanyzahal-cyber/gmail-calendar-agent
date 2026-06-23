@@ -16,6 +16,14 @@ TIMEZONE_OFFSET = "+03:00"          # Asia/Jerusalem (IDT)
 
 DEFAULT_DURATION_MIN = 60
 
+# A pre-existing commitment used in MOCK MODE so the agent's DECLINED branch is
+# demonstrable: it overlaps one dataset meeting (e01, Wed 24/6 14:00), which the
+# agent then declines and offers to reschedule. Shared by src.run and exp_03 so
+# the runnable agent and the published report agree.
+MOCK_BUSY_SLOTS: list[tuple[str, str]] = [
+    ("2026-06-24T14:00:00+03:00", "2026-06-24T15:00:00+03:00"),
+]
+
 
 def get_mode() -> str:
     """Return 'mock' (default) or 'live'."""

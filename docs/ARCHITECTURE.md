@@ -62,6 +62,6 @@ src/
   agent.py           decide() + run_agent(): the four-outcome loop
   run.py             unified CLI runner (mock/live)
 experiments/         labeled dataset + 3 experiments + run_all -> output/report.html
-tests/               38 tests, 100% backend-logic coverage
+tests/               39 tests, 100% backend-logic coverage
 gmail_calendar_agent.py   the live Google-API CLI used by the Skills
 ```

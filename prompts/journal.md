@@ -27,7 +27,7 @@ step, not a transcript.
    → `experiments/run_all.py` → `output/report.html`. Result: rules 78% detection
    / 45% boundary; LLM & hybrid 100%.
 
-7. **Make it trustworthy.** "Write tests for all backend logic." → 38 tests,
+7. **Make it trustworthy.** "Write tests for all backend logic." → 39 tests,
    100% coverage of `src/` (live API wrappers excluded as integration code).
 
 8. **Decompose the skill.** "Split into scan-inbox + schedule-meeting with a

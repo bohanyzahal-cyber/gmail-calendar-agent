@@ -17,7 +17,7 @@
 - [x] `.claude/skills/`: scan-inbox + schedule-meeting + meeting-scheduler
 
 ## Verify
-- [x] 38 tests passing, 100% backend coverage (`uv run pytest --cov=src`)
+- [x] 39 tests passing, 100% backend coverage (`uv run pytest --cov=src`)
 - [x] Experiments + report (`uv run python -m experiments.run_all` → `output/report.html`)
 - [x] End-to-end live run created real events + drafts
 - [x] Practice emails: `uv run seed_test_emails.py` (`--cleanup` to remove)

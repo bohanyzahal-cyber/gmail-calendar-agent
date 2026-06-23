@@ -18,7 +18,7 @@ Status: ✅ done · 🔧 in progress · ⬜ todo.
 
 ## M3 — Experiments & tests  ✅
 - ✅ 3 experiments + `run_all` → CSV/PNG + `output/report.html` (measured results).
-- ✅ 38 tests, 100% backend coverage.
+- ✅ 39 tests, 100% backend coverage.
 
 ## M4 — Skills & docs  ✅
 - ✅ `.claude/skills/`: scan-inbox + schedule-meeting + meeting-scheduler orchestrator.

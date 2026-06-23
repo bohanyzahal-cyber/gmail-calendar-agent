@@ -6,7 +6,7 @@ Everything runs offline against the labeled dataset.
 uv sync
 uv run python -m src.run            # print the agent's decisions over the dataset
 uv run python -m experiments.run_all  # run experiments -> output/report.html
-uv run pytest                       # 38 tests
+uv run pytest                       # 39 tests
 ```
 
 ## Live mode (real Gmail + Calendar)

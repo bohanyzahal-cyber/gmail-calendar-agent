@@ -38,7 +38,7 @@ meetings; multi-user/server deployment.
 - **Intelligence (≥40% LLM):** all classification/extraction is LLM-driven, not
   rigid rules — and this is **measured** (see §7), not assumed.
 - **Determinism:** an offline MOCK MODE makes tests and experiments reproducible.
-- **Quality:** 38 automated tests, 100% coverage of backend logic.
+- **Quality:** 39 automated tests, 100% coverage of backend logic.
 - **Safety:** drafts only (never sends), never deletes.
 
 ## 6. Architecture

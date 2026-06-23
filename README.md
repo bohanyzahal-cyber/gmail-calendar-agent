@@ -1,7 +1,7 @@
 # 📧🗓️ Gmail & Calendar Scheduling Agent
 
 > BIU — *יישומי בינה מלאכותית* · L08 Bonus Assignment
-> `mock + live` · `38 tests, 100% backend coverage` · `Skill + Google APIs`
+> `mock + live` · `39 tests, 100% backend coverage` · `Skill + Google APIs`
 
 An AI agent that reads your recent Gmail, **understands free-text meeting
 requests** (Hebrew & English), checks your Google Calendar, and then **books the
@@ -65,7 +65,7 @@ seed_test_emails.py        inject practice emails into a real inbox
 src/                       models · config · dataset · rules · llm · fusion ·
                            gmail_client · calendar_client · agent · run
 experiments/               labeled dataset + 3 experiments + run_all
-tests/                     38 tests (100% backend coverage)
+tests/                     39 tests (100% backend coverage)
 .claude/skills/            scan-inbox · schedule-meeting · meeting-scheduler
 docs/                      PRD · PLAN · TODO · ARCHITECTURE · GOOGLE_SETUP · LIVE_SETUP
 output/                    generated: report.html + CSV/PNG
@@ -78,7 +78,7 @@ screenshots/               documenting screenshots (see screenshots/README.md)
 uv sync
 uv run python -m src.run               # agent decisions over the dataset
 uv run python -m experiments.run_all   # experiments -> output/report.html
-uv run pytest                          # 38 tests
+uv run pytest                          # 39 tests
 ```
 
 ## 🔐 Live mode (real Gmail + Calendar)

@@ -92,14 +92,22 @@ AGENT_MODE=live uv run python -m src.run --query "newer_than:3d" --act
 ```
 
 ## 📸 Screenshots
-_Add images to `screenshots/` (see its README); they render here:_
 
 | | |
 |---|---|
 | ![OAuth verify](screenshots/01-oauth-verify.png) | ![Agent run](screenshots/02-agent-run.png) |
-| **OAuth verified** (draft + event) | **Agent triaging the inbox** |
+| **OAuth verified** — draft + event created | **Agent triaging the inbox** — created 4 / declined 1 / needs_info 6 / ignored 7 |
 | ![Calendar event](screenshots/03-calendar-event.png) | ![Draft reply](screenshots/04-draft-reply.png) |
-| **Event created from an email** | **Draft proposing another time** |
+| **Events created on the calendar** | **Drafts the agent wrote** (e.g. "needs info", alternative time) |
+
+### Experiment report (`output/report.html`)
+
+![Experiment report](screenshots/05-report.png)
+
+| | | |
+|---|---|---|
+| ![Detection](screenshots/06-exp1-detection.png) | ![Boundary](screenshots/07-exp2-boundary.png) | ![Actions](screenshots/08-exp3-actions.png) |
+| Detection: rules 78% → LLM/hybrid 100% | Boundary: rules 45% → 100% | Action distribution |
 
 ## 🛡️ Security
 `credentials.json` and `token.json` are **secrets** and are git-ignored — **never

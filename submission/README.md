@@ -12,4 +12,7 @@ Export the filled template as `<groupcode>ex01.pdf` and submit it on Moodle.
 > Before submitting, confirm that `credentials.json`, `token.json` and
 > `.seeded_ids.json` were **not** pushed (they are git-ignored).
 
-Place the final PDF here for reference (it is not required to be in the repo).
+**Do not commit the PDF to this repository.** Per the course rules the GitHub
+repo must contain **no PDF files**, and this PDF also holds ID numbers. It is
+submitted on Moodle only — the screenshots live embedded in the top-level
+[README](../README.md), not in any PDF.
